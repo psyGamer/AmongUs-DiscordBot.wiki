@@ -16,4 +16,4 @@ Make sure to not remove the **parentheses** or the **quotation marks**.
   * `call_to_display_game_code`: The ID of the voice channel that should be renamed to the Game Code or `0` if no channel should be renamed.
   * `among_us_call`: The ID of the voice channel in which the event should be hosted. (If you set `0` it won't work)
   * `chat_for_admins`: The ID of the text channel in which host options should be displayed.
-  * `use_german`: Set this to `true` if you want the messages to be german.
+* `use_german`: Set this to `true` if you want the messages to be german.
